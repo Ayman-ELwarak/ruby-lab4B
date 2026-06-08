@@ -73,4 +73,6 @@ jobs:
       - name: Run tests
         env:
           RAILS_ENV: test
-        run: bin/rails db:test:prepare test
+        run: |
+          chmod +x bin/rails
+          bin/rails db:test:prepare test
